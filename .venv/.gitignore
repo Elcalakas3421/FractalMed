@@ -1,0 +1,33 @@
+# Entorno virtual
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# VS Code
+.vscode/
+
+# PyInstaller
+build/
+dist/
+
+# Caché
+.pytest_cache/
+.mypy_cache/
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Archivos temporales
+*.log
+
+# Resultados generados
+outputs/
+
+# Si tu dataset es muy grande, ignóralo
+data/
